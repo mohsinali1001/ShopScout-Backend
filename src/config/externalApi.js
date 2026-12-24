@@ -1,10 +1,9 @@
-
 import axios from "axios";
 import { env } from "./env.js";
 
 const externalApi = axios.create({
   baseURL: env.dummyJsonBaseUrl,
-  timeout: 10000,
+  timeout: 15000,
   headers: {
     Accept: "application/json"
   }
